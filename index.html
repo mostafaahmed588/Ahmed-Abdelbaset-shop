@@ -2,139 +2,97 @@
 <html lang="ar" dir="rtl">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر قطع غيار السايلوهات</title>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 
-<title>قطع غيار السايلوهات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
 </head>
 
-
 <body>
 
+    <!-- Header -->
 
-<header>
-
-    <div class="top-bar">
+    <header>
 
         <div class="logo">
-            🏭 Ahmed Abdelbaset
+            <h2>🏭 Ahmed Abdlbaset</h2>
         </div>
 
+        <nav>
 
-        <div class="social-top">
+            <a href="#">الرئيسية</a>
+            <a href="#">المنتجات</a>
+            <a href="#">تواصل معنا</a>
 
-            <a href="https://facebook.com/" target="_blank" class="facebook">
-                f
-            </a>
+        </nav>
 
+    </header>
 
-            <a href="https://instagram.com/" target="_blank" class="instagram">
-                ◎
-            </a>
+    <!-- Hero -->
 
+    <section class="hero">
 
-            <a href="https://wa.me/201001234567" target="_blank" class="whatsapp">
-                ☎
+        <div class="overlay">
+
+            <h1>متجر قطع غيار السايلوهات</h1>
+
+            <p>
+                جميع قطع الغيار الأصلية الخاصة بالسيور والنواقل والمواتير والرولمان بلي
+            </p>
+
+            <a href="#products" class="btn">
+                تصفح المنتجات
             </a>
 
         </div>
 
-    </div>
+    </section>
 
+    <!-- المنتجات -->
 
-    <p>
-        قطع غيار السايلوهات
-    </p>
+    <section class="products-section" id="products">
 
+        <h2>المنتجات</h2>
 
-</header>
+        <div id="products" class="products-grid">
 
+            <!-- JavaScript -->
 
+        </div>
 
+    </section>
 
-<section class="hero">
+    <!-- Pagination -->
 
-    <div>
+    <section class="pages">
 
-        <h1>
-            قطع غيار السايلوهات
-        </h1>
+        <button id="prev">السابق</button>
 
-        <span>
-            سيور - رولمان بلي - مواتير - تروس
-        </span>
+        <div id="numbers"></div>
 
-    </div>
+        <button id="next">التالي</button>
 
-</section>
+    </section>
 
+    <!-- Footer -->
 
+    <footer>
 
+        <h3>© Design by Eng Mostafa Ahmed</h3>
 
+        <p>متجر قطع غيار السايلوهات</p>
 
-<section class="products-section">
+    </footer>
 
-
-<h2>
-المنتجات
-</h2>
-
-
-<div class="products" id="products">
-
-</div>
-
-
-
-
-<div class="pagination">
-
-<button id="prev">
-السابق
-</button>
-
-
-<div id="numbers"></div>
-
-
-<button id="next">
-التالي
-</button>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-<footer>
-
-<p>
-Design By Eng Mostafa Ahmed
-</p>
-
-<h3>
-SILO PARTS
-</h3>
-
-</footer>
-
-
-
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
+    
 
 </body>
 
