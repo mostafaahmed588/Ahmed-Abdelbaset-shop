@@ -510,6 +510,11 @@ function goToPage(page){
 
     showProducts(currentPage);
 
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
 }
 
 
@@ -528,6 +533,11 @@ next.onclick = function(){
 
         showProducts(currentPage);
 
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
     }
 
 };
@@ -538,15 +548,18 @@ next.onclick = function(){
 
 prev.onclick = function(){
 
-
     if(currentPage > 1){
 
         currentPage--;
 
         showProducts(currentPage);
 
-    }
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
 
+    }
 
 };
 
