@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mostafaahmed588.github.io/Ahmed-Abdelbaset-shop/sitemap.xml
