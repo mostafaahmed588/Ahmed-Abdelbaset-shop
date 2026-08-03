@@ -1,122 +1,260 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>متجر قطع غيار السايلوهات</title>
 
-    <link rel="stylesheet" href="style.css">
+    <!-- عنوان الموقع في جوجل -->
+    <title>أحمد عبدالباسط لقطع غيار السايلوهات | قطع غيار سيلو</title>
 
+    <!-- وصف الموقع في نتائج البحث -->
+    <meta
+        name="description"
+        content="أحمد عبدالباسط لقطع غيار السايلوهات. قطع غيار السايلوهات والسيور والنواقل والمواتير والرولمان بلي وقطع الغيار الخاصة بمعدات السايلوهات."
+    >
+
+    <!-- كلمات مفتاحية مساعدة لفهم محتوى الموقع -->
+    <meta
+        name="keywords"
+        content="قطع غيار السايلوهات, قطع غيار سيلو, السايلوهات, سيلو, قطع غيار السيلو, قطع غيار سيور, قطع غيار نواقل, مواتير السايلوهات, رولمان بلي, أحمد عبدالباسط"
+    >
+
+    <meta name="author" content="Ahmed Abdlbaset">
+
+    <!-- السماح لمحركات البحث بفهرسة الموقع -->
+    <meta name="robots" content="index, follow">
+
+    <!-- لون المتصفح على الموبايل -->
+    <meta name="theme-color" content="#111827">
+
+    <!-- الخط -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
+
 <body>
 
-    <!-- Header -->
+
+    <!-- ================= HEADER ================= -->
 
     <header>
 
         <div class="logo">
-            <h2>🏭 Ahmed Abdlbaset</h2>
+
+            <h2>
+                🏭 أحمد عبدالباسط
+            </h2>
+
         </div>
+
 
         <nav>
 
-            <a href="#">الرئيسية</a>
-            <a href="#">المنتجات</a>
-            <a href="#">تواصل معنا</a>
+            <a href="#home">
+                الرئيسية
+            </a>
+
+            <a href="#products">
+                المنتجات
+            </a>
+
+            <a href="#contact">
+                تواصل معنا
+            </a>
 
         </nav>
 
     </header>
 
-    <!-- Hero -->
 
-    <section class="hero">
 
-        <div class="overlay">
+    <!-- ================= HERO ================= -->
 
-            <h1>متجر قطع غيار السايلوهات</h1>
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="overlay">
+
+                <h1>
+                    أحمد عبدالباسط لقطع غيار السايلوهات
+                </h1>
+
+
+                <p>
+                    متخصصون في قطع غيار السايلوهات والسيور والنواقل والمواتير
+                    والرولمان بلي وقطع الغيار الخاصة بمعدات السايلوهات.
+                </p>
+
+
+                <div class="hero-buttons">
+
+
+                    <a
+                        href="#products"
+                        class="btn"
+                    >
+                        تصفح قطع الغيار
+                    </a>
+
+
+                    <a
+                        href="https://wa.me/201002596339"
+                        class="btn whatsapp-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        💬 تواصل عبر واتساب
+                    </a>
+
+
+                    <a
+                        href="tel:01002596339"
+                        class="btn phone-btn"
+                    >
+                        📞 اتصل بنا
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PRODUCTS ================= -->
+
+        <section
+            class="products-section"
+            id="products"
+        >
+
+            <h2>
+                قطع غيار السايلوهات
+            </h2>
+
 
             <p>
-                جميع قطع الغيار الأصلية الخاصة بالسيور والنواقل والمواتير والرولمان بلي
+                نوفر مجموعة متنوعة من قطع غيار السايلوهات ومعدات النقل والسيور
+                والمواتير والرولمان بلي وغيرها من قطع الغيار.
             </p>
 
-           <div class="hero-buttons">
 
-```
-<a href="#products" class="btn">
-    تصفح المنتجات
-</a>
+            <!-- المنتجات يتم تحميلها بواسطة JavaScript -->
 
-<a
-    href="https://wa.me/201002596339"
-    class="btn whatsapp-btn"
-    target="_blank"
-    rel="noopener noreferrer"
->
-    💬 واتساب
-</a>
+            <div
+                class="products-grid"
+                id="products-grid"
+            >
+            </div>
 
-<a
-    href="tel:01002596339"
-    class="btn phone-btn"
->
-    📞 تواصل معي
-</a>
-```
+        </section>
 
-</div>
+
+
+        <!-- ================= PAGINATION ================= -->
+
+        <section class="pages">
+
+            <button id="prev">
+                السابق
+            </button>
+
+
+            <div id="numbers"></div>
+
+
+            <button id="next">
+                التالي
+            </button>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section
+        class="contact-section"
+        id="contact"
+    >
+
+        <h2>
+            تواصل مع أحمد عبدالباسط
+        </h2>
+
+
+        <p>
+            للاستفسار عن قطع غيار السايلوهات والأسعار والتوافر،
+            تواصل معنا مباشرة.
+        </p>
+
+
+        <div class="contact-buttons">
+
+
+            <a
+                href="https://wa.me/201002596339"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                💬 واتساب
+            </a>
+
+
+            <a href="tel:01002596339">
+                📞 01002596339
+            </a>
 
 
         </div>
 
     </section>
 
-    <!-- المنتجات -->
 
-    <section class="products-section" id="products">
 
-        <h2>المنتجات</h2>
-
-        <div id="products" class="products-grid">
-
-            <!-- JavaScript -->
-
-        </div>
-
-    </section>
-
-    <!-- Pagination -->
-
-    <section class="pages">
-
-        <button id="prev">السابق</button>
-
-        <div id="numbers"></div>
-
-        <button id="next">التالي</button>
-
-    </section>
-
-    <!-- Footer -->
+    <!-- ================= FOOTER ================= -->
 
     <footer>
 
-        <h3>© Design by Eng Mostafa Ahmed</h3>
+        <h3>
+            © أحمد عبدالباسط لقطع غيار السايلوهات
+        </h3>
 
-        <p>متجر قطع غيار السايلوهات</p>
+
+        <p>
+            قطع غيار السايلوهات والسيور والنواقل والمواتير والرولمان بلي
+        </p>
 
     </footer>
 
+
+
+    <!-- JavaScript -->
+
     <script src="script.js"></script>
-    
+
 
 </body>
 
 </html>
+```
